@@ -4,7 +4,7 @@
 
 **Formal Assurance for Solana, L1s & DeFi · Pure Lean 4 Research**
 
-[`@Euclids` on X](https://x.com/Euclids) · [`github.com/EuclidProofs`](https://github.com/EuclidProofs)
+[`@Euclid_proof` on X](https://x.com/Euclid_proof) · [`github.com/EuclidProofs`](https://github.com/EuclidProofs)
 
 | Toolchain | Verified Suite | Proof Integrity |
 | :---: | :---: | :---: |
@@ -62,6 +62,6 @@ All exported theorems are audited via `#print axioms` to guarantee zero `sorryAx
 <div align="center">
 
 **Proofs, not promises.**  
-Scoping & Inquiries: DM [**`@Euclids`**](https://x.com/Euclids) on X
+Scoping & Inquiries: DM [**`@Euclid_proof`**](https://x.com/Euclid_proof) on X
 
 </div>
