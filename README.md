@@ -2,7 +2,7 @@
 
 # E U C L I D S
 
-**Formal Assurance for Solana, L1s & DeFi · Pure Lean 4 Research**
+**Formal Assurance for DeFi · Pure Lean 4 Research**
 
 [`@Euclid_proof` on X](https://x.com/Euclid_proof) · [`github.com/EuclidProofs`](https://github.com/EuclidProofs)
 
